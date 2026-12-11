@@ -64,6 +64,16 @@
       "tintColor": "34C759",
       "versions": [
         {
+          "version": "0.9.9",
+          "buildVersion": "27",
+          "date": "2026-12-11T01:15:08Z",
+          "downloadURL": "https://github.com/Sentechtipsvn/Sweep/releases/download/sendeli-0.9.9-build27/Sendeli-0.9.9-build27.ipa",
+          "size": 4545405,
+          "sha256": "cb610f54c5e711eaea00afddb4cfeb6ce69b9abe5a24431523ed50e961556447",
+          "minOSVersion": "17.0",
+          "localizedDescription": "Bản thử nghiệm Smart Toolkit. Bổ sung kiểm tra hồ sơ ký của Sendeli và SweepShare, đếm ngược mốc nhắc gia hạn, hỗ trợ đối chiếu với AltStore. Giữ chức năng báo cáo và chia sẻ ảnh hiện có."
+        },
+        {
           "version": "0.9.8",
           "buildVersion": "26",
           "date": "2026-12-02T23:13:42Z",
