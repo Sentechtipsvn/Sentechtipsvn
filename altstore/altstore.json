@@ -59,10 +59,20 @@
       "bundleIdentifier": "com.sentechtipsvn.sweep",
       "developerName": "SenTechTipsVN",
       "subtitle": "Quản lý đơn và đối soát giao hàng",
-      "localizedDescription": "Sendeli giúp nhận ảnh phiếu từ bảng chia sẻ hoặc thư viện Ảnh, quản lý đơn giao hàng, tạo VietQR theo số tiền, chỉ đường Google Maps và đối soát theo tháng.\n\nYêu cầu iOS 17.0 trở lên. Khi cài, giữ tiện ích mở rộng để nhận ảnh từ bảng chia sẻ.",
+      "localizedDescription": "Sendeli giúp nhận ảnh phiếu từ bảng chia sẻ hoặc thư viện Ảnh, quản lý đơn giao hàng, tạo VietQR theo số tiền, chỉ đường Google Maps và đối soát theo tháng.\n\nYêu cầu iOS 16.0 trở lên. Khi cài, giữ tiện ích mở rộng để nhận ảnh từ bảng chia sẻ.",
       "iconURL": "https://raw.githubusercontent.com/Sentechtipsvn/Sweep/a9f796d79f0364d0dd6bb300435f1d8f83c26dd5/Sweep/Assets.xcassets/AppIcon.appiconset/AppIcon.png",
       "tintColor": "34C759",
       "versions": [
+        {
+          "version": "1.0.0",
+          "buildVersion": "29",
+          "date": "2026-12-22T15:10:11Z",
+          "downloadURL": "https://raw.githubusercontent.com/Sentechtipsvn/Sentechtipsvn/f34a65bfaa077037876dc2dee3a8d1bb9cb2a5fa/altstore/releases/1.0.0/Sendeli-1.0.0-build29-R2.ipa",
+          "size": 6571417,
+          "sha256": "96971f34d44e89e6c118d70cb246d922409d2f53c82a1d9beb99bfaf766f116d",
+          "minOSVersion": "16.0",
+          "localizedDescription": "Bản thử nghiệm B29 R2. Cải thiện khả năng đọc địa chỉ trên phiếu giao hàng. Tên và địa chỉ có thể còn sai ký tự, hãy đối chiếu với ảnh gốc trước khi lưu đơn. Khi cài đặt, hãy giữ tiện ích chia sẻ để nhận ảnh."
+        },
         {
           "version": "0.9.9",
           "buildVersion": "27",
